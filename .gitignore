@@ -1,1 +1,11 @@
 _drafts/
+.DS_Store
+
+# 환경변수·키 파일은 커밋하지 않는다 (이 저장소는 public).
+.env
+.env.*
+!.env.example
+*.pem
+
+# 배포용 임시 산출물
+*.zip
