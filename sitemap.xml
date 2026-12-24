@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ggulddak.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,6 +31,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.ggulddak.com/posts/air-purifier-filter-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ggulddak.com/posts/bathroom-corner-shelf-storage</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -44,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.ggulddak.com/posts/bathroom-heater-moisture-guide</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -62,7 +68,7 @@
   </url>
   <url>
     <loc>https://www.ggulddak.com/posts/bedding-dust-mite-washing-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -97,6 +103,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ggulddak.com/posts/electric-heating-cost-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ggulddak.com/posts/electric-lint-remover-guide</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -121,8 +133,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ggulddak.com/posts/foods-not-to-refrigerate-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ggulddak.com/posts/fridge-temperature-by-section-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -134,7 +152,7 @@
   </url>
   <url>
     <loc>https://www.ggulddak.com/posts/humidifier-cleaning-routine-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -152,7 +170,7 @@
   </url>
   <url>
     <loc>https://www.ggulddak.com/posts/kitchen-sponge-hygiene-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -253,6 +271,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ggulddak.com/posts/tumbler-cleaning-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ggulddak.com/posts/under-bed-storage-box-guide</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -265,14 +289,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ggulddak.com/posts/washing-machine-cleaning-schedule-guide</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ggulddak.com/posts/washing-machine-drum-cleaner</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ggulddak.com/posts/winter-clothes-washing-guide</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
